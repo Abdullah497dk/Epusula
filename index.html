@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e‑Pusula: Başarıya Giden Yolun Pusulası</title>
+    <meta name="description" content="e‑Pusula; LGS hazırlık, Matematik Olimpiyatı ve STEM programlarıyla öğrencilere başarıya giden yolda rehberlik eder.">
+    <meta name="author" content="e‑Pusula Akademi">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root">
+        <!-- Header -->
+        <header class="sticky top-0 z-30 backdrop-blur bg-background/70 border-b">
+            <nav class="container mx-auto flex items-center justify-between py-4">
+                <div class="flex items-center gap-2">
+                    <img src="/assets/logo.png" alt="e‑Pusula logo" class="h-9 w-9 rounded-md" loading="lazy">
+                    <span class="font-display text-lg font-semibold">e‑Pusula</span>
+                </div>
+                <ul class="hidden md:flex items-center gap-6 text-sm">
+                    <li><a href="#about">Hakkımızda</a></li>
+                    <li><a href="#programs">Programlar</a></li>
+                    <li><a href="#system">Sistemimiz</a></li>
+                    <li><a href="#contact">İletişim</a></li>
+                    <li><a href="https://forms.gle/o2jsCjgq6iahDkEj6" target="_blank" rel="noreferrer">Başvur</a></li>
+                    <li><a href="#trial">Deneme Dersini Girin</a></li>
+                </ul>
+                <button class="md:hidden h-10 w-10" aria-label="Menüyü aç" type="button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="4" x2="20" y1="12" y2="12"></line>
+                        <line x1="4" x2="20" y1="6" y2="6"></line>
+                        <line x1="4" x2="20" y1="18" y2="18"></line>
+                    </svg>
+                </button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="hero" class="relative overflow-hidden py-16 md:py-24">
+            <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+                        Başarıya giden yolun <span class="text-primary border-b-4 border-primary/30 pb-1">pusulası</span>
+                    </h1>
+                    <p class="text-muted-foreground text-lg md:text-xl">Türkiye’nin en iyi lise ve üniversitelerinde okuyan öğrencilerden rehberlik.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://forms.gle/o2jsCjgq6iahDkEj6" target="_blank" rel="noreferrer">
+                            <button class="bg-gradient-hero text-primary-foreground shadow-glow h-11 rounded-md px-8">Bize Katılın!</button>
+                        </a>
+                        <a href="https://wa.me/905518420888" target="_blank" rel="noreferrer">
+                            <button class="border bg-background hover:bg-accent h-11 rounded-md px-8">Bize Soru Sorun (WhatsApp)</button>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative rounded-xl overflow-hidden shadow-elevated">
+                    <img src="/assets/hero-image.jpg" alt="e‑Pusula kahraman görseli" loading="eager" class="w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 md:py-24">
+            <div class="container mx-auto grid lg:grid-cols-2 gap-10 items-center">
+                <div class="space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-bold">Biz Kimiz?</h2>
+                    <p class="text-muted-foreground text-lg">e‑Pusula; Türkiye’nin en iyi lise ve üniversitelerinde okuyan, uluslararası arenada Türkiye’yi başarıyla temsil etmiş seçkin öğrenciler tarafından kurulan bir eğitim platformudur.</p>
+                </div>
+                <div class="rounded-lg border bg-card shadow-sm">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold">Neden e‑Pusula?</h3>
+                        <p class="text-sm text-muted-foreground">Öğrenciler ve veliler için net, planlı ve motive edici bir öğrenme deneyimi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs Section -->
+        <section id="programs" class="py-16 md:py-24 bg-muted/40">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Programlarımız</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="rounded-lg border bg-card shadow-sm p-6">
+                        <h3 class="text-2xl font-semibold">İlkokul Matematik</h3>
+                        <p class="text-sm text-muted-foreground">Temel beceriler, oyunlaştırma ve sağlam altyapı.</p>
+                    </div>
+                    <div class="rounded-lg border bg-card shadow-sm p-6">
+                        <h3 class="text-2xl font-semibold">İlkokul Fen</h3>
+                        <p class="text-sm text-muted-foreground">Merak uyandıran deneyler ve keşif temelli öğrenme.</p>
+                    </div>
+                    <div class="rounded-lg border bg-card shadow-sm p-6">
+                        <h3 class="text-2xl font-semibold">Ortaokul Matematik</h3>
+                        <p class="text-sm text-muted-foreground">Kavram odaklı ilerleme ve problem çözme.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="container mx-auto grid lg:grid-cols-2 gap-10 items-start">
+                <div class="space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-bold">Gelin beraber istişare edelim</h2>
+                    <p class="text-muted-foreground text-lg">Kayıt ve detaylar için formu doldurun; ekibimiz en kısa sürede sizinle iletişime geçsin.</p>
+                    <div class="rounded-xl p-6 bg-gradient-hero text-primary-foreground shadow-glow">
+                        <p class="font-semibold">Telefon:</p>
+                        <p class="mb-3">+90 551 842 0888</p>
+                        <p class="font-semibold">E‑posta:</p>
+                        <p>epusula.akademi@gmail.com</p>
+                    </div>
+                </div>
+                <div class="rounded-lg border bg-card shadow-sm">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold">Başvuru Formu</h3>
+                        <p class="text-sm text-muted-foreground">Google Form üzerinden hızlı başvuru yapın.</p>
+                        <div class="text-center mt-4">
+                            <a href="https://forms.gle/o2jsCjgq6iahDkEj6" target="_blank" rel="noreferrer">
+                                <button class="bg-gradient-cta text-primary-foreground shadow-glow h-11 rounded-md px-8">Google Formu Aç</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t py-8">
+            <div class="container mx-auto grid md:grid-cols-3 gap-6 items-center">
+                <div class="flex items-center gap-2">
+                    <img src="/assets/logo.png" alt="e‑Pusula logo" class="h-8 w-8 rounded-md" loading="lazy">
+                    <span class="text-lg font-semibold">e‑Pusula</span>
+                </div>
+                <div class="text-sm text-muted-foreground">© 2025 e‑Pusula Akademi. Tüm hakları saklıdır.</div>
+                <div class="flex gap-4 justify-start md:justify-end text-sm">
+                    <a href="tel:+905518420888">+90 551 842 0888</a>
+                    <a href="mailto:epusula.akademi@gmail.com">epusula.akademi@gmail.com</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
